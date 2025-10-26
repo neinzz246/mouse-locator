@@ -1,0 +1,15 @@
+{
+  "name": "mouse-locator",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "cd my-frontend && npm run dev",
+    "build": "cd my-frontend && npm run build",
+    "preview": "cd my-frontend && npm run preview",
+    "install-all": "cd my-frontend && npm install",
+    "deploy": "cd my-frontend && npm run deploy"
+  },
+  "devDependencies": {
+    "gh-pages": "^6.3.0"
+  }
+}
